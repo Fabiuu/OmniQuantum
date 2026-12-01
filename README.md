@@ -1,123 +1,123 @@
 # OmniQuantum
 
-## O universo quântico não precisa ficar distante.
+## The quantum universe doesn't have to feel distant.
 
-Ciência, código e curiosidade em uma só experiência. Explore notícias, investigue pesquisas, experimente circuitos e conheça as empresas que estão construindo o setor.
+Science, code and curiosity in a single experience. Explore the news, dig into research, experiment with circuits and meet the companies building the field.
 
-[Acessar a OmniQuantum](https://omniquantum.vercel.app/) · [Apresentação anterior e capturas históricas](docs/historico/apresentacao-anterior/README.md)
+[Open OmniQuantum](https://omniquantum.vercel.app/) · [Previous presentation and historical screenshots](docs/historico/apresentacao-anterior/README.md)
 
-> Beta em evolução. Capturas reais da interface em 31/10/2026. As limitações de simulação, IA, dados e conectividade estão descritas abaixo.
+> Evolving beta. Real interface screenshots from 10/31/2026. The limits of simulation, AI, data and connectivity are described below.
 
-## Uma nova experiência para explorar o universo quântico
+## A new experience for exploring the quantum universe
 
-A OmniQuantum reúne notícias, pesquisas, programação, comunidade e empresas do setor em uma experiência visual feita para despertar curiosidade e levar você às fontes. Do primeiro contato com um qubit ao estudo de circuitos, o ponto de partida está aqui.
+OmniQuantum brings news, research, programming, community and the sector's companies together in a visual experience built to spark curiosity and take you to the sources. From your first encounter with a qubit to the study of circuits, the starting point is here.
 
-![Uma nova experiência para explorar o universo quântico](1-vitrine-2026-10-31-inicio.png)
+![A new experience for exploring the quantum universe](1-vitrine-2026-10-31-inicio.png)
 
-- Uma interface com fundos imersivos, camadas de vidro, animações e navegação adaptada ao celular e ao computador.
-- Português, inglês e espanhol na interface. A disponibilidade de tradução varia conforme o conteúdo e a fonte.
-- Oito áreas conectadas: visão geral, notícias, publicações, laboratório, mercados, pesquisas, itens salvos e sobre o projeto.
+- An interface with immersive backgrounds, glass layers, animations and navigation adapted to phone and computer.
+- Portuguese, English and Spanish in the interface. Translation availability varies with the content and the source.
+- Eight connected areas: overview, news, publications, lab, markets, research, saved items and about the project.
 
-## Notícias: descubra, filtre, confira
+## News: discover, filter, verify
 
-Acompanhe temas do universo quântico sem perder o caminho até a publicação original.
+Follow quantum-universe topics without losing the path back to the original publication.
 
-![Notícias: descubra, filtre, confira](2-vitrine-2026-10-31-noticias.png)
+![News: discover, filter, verify](2-vitrine-2026-10-31-noticias.png)
 
-- Curadoria editorial e coleta periódica de notícias de fontes públicas, com busca e filtros por tema.
-- Cartões com imagens automáticas, indicação de imagem relacionada ou ilustração editorial e crédito quando disponível.
-- Títulos em múltiplos idiomas, favoritos e acesso à fonte. A imagem da notícia também abre a publicação de origem.
-- Uma notícia no índice não é um atestado científico. Consulte a fonte, os métodos e as ressalvas do trabalho.
+- Editorial curation and periodic collection of news from public sources, with search and topic filters.
+- Cards with automatic images, related-image or editorial-illustration labels, and credit when available.
+- Headlines in multiple languages, favorites and access to the source. The news image also opens the original publication.
+- A news item in the index is not a scientific endorsement. Check the source, the methods and the caveats of the work.
 
-## Quantum Lab: ideias ganham forma
+## Quantum Lab: ideas take shape
 
-Um espaço para explorar código, experimentar circuitos didáticos e pedir ajuda à Omni, sem confundir simulação com hardware quântico.
+A space to explore code, experiment with teaching circuits and ask Omni for help, without confusing simulation with quantum hardware.
 
-![Quantum Lab: ideias ganham forma](3-vitrine-2026-10-31-laboratorio.png)
+![Quantum Lab: ideas take shape](3-vitrine-2026-10-31-laboratorio.png)
 
-- Editor com exemplos de Qiskit, PennyLane, OpenQASM 3, Q# / QDK, Cirq e CUDA-Q.
-- Execução local de um subconjunto didático de OpenQASM, por vetor de estado, com até 6 qubits.
-- Ferramentas do laboratório para exemplos, simulações, projetos e compartilhamento.
-- Assistente Omni com pesquisa web após envio explícito, entrada na conta e declaração de idade de 18 anos ou mais.
-- O código e a saída atuais só acompanham a pergunta quando essa opção está marcada. A IA não executa o código nem altera o editor sozinha.
-- Histórico privado associado à conta, com exclusão de registros e da conta. Não confunda esse histórico com a conversa temporária do mascote.
+- Editor with examples in Qiskit, PennyLane, OpenQASM 3, Q# / QDK, Cirq and CUDA-Q.
+- Local execution of a teaching subset of OpenQASM, by state vector, with up to 6 qubits.
+- Lab tools for examples, simulations, projects and sharing.
+- Omni assistant with web search after explicit submission, account sign-in and a declaration of being 18 or older.
+- The current code and output only travel with the question when that option is checked. The AI does not run the code nor change the editor on its own.
+- Private history tied to the account, with deletion of records and of the account. Don't confuse this history with the mascot's temporary chat.
 
-## Omni: companhia durante a exploração
+## Omni: company while you explore
 
-O mascote Omni acompanha a navegação e oferece um ponto de conversa leve dentro da experiência.
+The Omni mascot follows your navigation and offers a light conversation point inside the experience.
 
-- A conversa do mascote é temporária: pode ser reiniciada ao navegar ou recarregar a página.
-- Esse comportamento é separado do histórico da assistente no laboratório. Não há promessa de memória permanente do mascote.
+- The mascot chat is temporary: it can reset when you navigate or reload the page.
+- This behavior is separate from the assistant's history in the lab. There is no promise of permanent mascot memory.
 
-## Pesquisas: vá além da manchete
+## Research: go beyond the headline
 
-Explore metadados de trabalhos científicos via OpenAlex e abra os links de origem para continuar a investigação.
+Explore metadata of scientific papers via OpenAlex and open the original links to keep investigating.
 
-![Pesquisas: vá além da manchete](4-vitrine-2026-10-31-pesquisas.png)
+![Research: go beyond the headline](4-vitrine-2026-10-31-pesquisas.png)
 
-- Busca de trabalhos e filtros para explorar o campo quântico.
-- Links para DOI e páginas de origem, conforme disponíveis nos registros.
-- Preprints, artigos e outros registros têm níveis diferentes de revisão. Presença no catálogo não comprova validade científica nem garante texto completo.
+- Paper search and filters to explore the quantum field.
+- Links to DOIs and source pages, as available in the records.
+- Preprints, articles and other records have different review levels. Presence in the catalog does not prove scientific validity nor guarantee full text.
 
-## Mercados: conheça quem constrói o setor
+## Markets: meet who builds the sector
 
-Descubra empresas relacionadas à tecnologia quântica e explore gráficos de mercado fornecidos pelo widget oficial TradingView.
+Discover companies related to quantum technology and explore market charts provided by the official TradingView widget.
 
-![Mercados: conheça quem constrói o setor](5-vitrine-2026-10-31-mercados.png)
+![Markets: meet who builds the sector](5-vitrine-2026-10-31-mercados.png)
 
-- Catálogo de empresas com descrições, busca, favoritos e comparação.
-- Gráficos reais do provedor, com períodos selecionáveis e identificação do símbolo e da bolsa.
-- Os dados podem ter atraso e dependem de conexão, bolsa e provedor. O painel não é recomendação de investimento.
+- Company catalog with descriptions, search, favorites and comparison.
+- Real charts from the provider, with selectable periods and identification of the symbol and the exchange.
+- Data may be delayed and depends on connection, exchange and provider. The dashboard is not investment advice.
 
-## Conversas: curiosidade vira comunidade
+## Conversations: curiosity becomes community
 
-Compartilhe perguntas, ideias e descobertas em uma comunidade em fase beta.
+Share questions, ideas and discoveries in a community in beta.
 
-![Conversas: curiosidade vira comunidade](6-vitrine-2026-10-31-publicacoes.png)
+![Conversations: curiosity becomes community](6-vitrine-2026-10-31-publicacoes.png)
 
-- Publicações, comentários e curtidas, com identificação de visitante e busca nas conversas carregadas.
-- Conteúdo da comunidade separado de exemplos de conversas fictícias.
-- Denúncia e recurso aparecem na interface, mas os fluxos de moderação ainda não foram comprovados de ponta a ponta em produção. Não há prazo ou resultado garantido.
+- Posts, comments and likes, with visitor identification and search across the loaded conversations.
+- Community content kept separate from fictional conversation examples.
+- Report and appeal appear in the interface, but the moderation flows have not yet been proven end to end in production. No deadline or outcome is guaranteed.
 
-## Sua coleção, do seu jeito
+## Your collection, your way
 
-Guarde referências para retomar depois e reúna suas descobertas em itens salvos.
+Save references to pick up later and gather your discoveries in saved items.
 
-![Sua coleção, do seu jeito](7-vitrine-2026-10-31-salvos.png)
+![Your collection, your way](7-vitrine-2026-10-31-salvos.png)
 
-- Favoritos e coleção local para organizar o que chamou sua atenção.
-- Parte da navegação, da curadoria incluída, dos exemplos e dos rascunhos funciona com dados locais.
-- Notícias carregadas da rede, pesquisas externas, conta, IA, comunidade e gráficos precisam de conectividade para suas funções online. O aplicativo não funciona integralmente offline.
+- Favorites and a local collection to organize what caught your attention.
+- Part of the navigation, the included curation, the examples and the drafts works with local data.
+- News loaded from the network, external research, account, AI, community and charts need connectivity for their online functions. The app does not work fully offline.
 
-## O salto em relação à apresentação anterior
+## The leap from the previous presentation
 
-A nova apresentação acompanha uma plataforma que deixou de ser descrita apenas como uma experiência local com exemplos estáticos.
+The new presentation accompanies a platform that is no longer described only as a local experience with static examples.
 
-- Antes: apresentação centrada no aplicativo local. Agora: conta e serviços online convivem com recursos locais.
-- Antes: destaque em circuitos demonstrativos e prompts. Agora: editor em várias linguagens, execução didática de OpenQASM e assistente de laboratório com pesquisa web.
-- Agora: notícias com imagens automáticas e acesso direto às fontes, pesquisa OpenAlex, gráficos TradingView e nova navegação visual.
-- A apresentação anterior continuará acessível em uma seção histórica visível deste repositório, com suas capturas originais. Ela documenta uma etapa anterior, não o estado atual.
+- Before: a presentation centered on the local app. Now: account and online services coexist with local features.
+- Before: emphasis on demo circuits and prompts. Now: a multi-language editor, teaching execution of OpenQASM and a lab assistant with web search.
+- Now: news with automatic images and direct access to sources, OpenAlex research, TradingView charts and new visual navigation.
+- The previous presentation remains accessible in a visible historical section of this repository, with its original screenshots. It documents an earlier stage, not the current state.
 
-## Transparência faz parte do projeto
+## Transparency is part of the project
 
-A ambição é abrir caminhos para aprender e explorar, não anunciar resultados que ainda não existem.
+The ambition is to open paths to learn and explore, not to announce results that don't exist yet.
 
-- Não executa em uma QPU nem demonstra vantagem quântica. A simulação local tem limites didáticos.
-- As outras linguagens do editor são exemplos visuais, sem execução de Python, Q#, Cirq ou CUDA-Q no aplicativo.
-- Respostas de IA não são validadas automaticamente como verdade científica. Confira fontes, versões, cálculos e resultados.
-- No laboratório, Tavily recebe a pergunta de pesquisa; Groq recebe pergunta, fontes e contexto marcado. Não envie dados pessoais, segredos ou código privado.
-- O beta é gratuito, mas há limites globais e limites dos provedores. Ausência de teto diário por conta não significa uso ilimitado.
-- Exemplos de conversas são fictícios. Imagens editoriais não devem ser confundidas com registros do experimento ou da notícia.
-- Código privado, credenciais e dados pessoais não fazem parte desta vitrine pública.
+- It does not run on a QPU nor demonstrate quantum advantage. The local simulation has teaching limits.
+- The editor's other languages are visual examples, with no execution of Python, Q#, Cirq or CUDA-Q in the app.
+- AI answers are not automatically validated as scientific truth. Check sources, versions, calculations and results.
+- In the lab, Tavily receives the research question; Groq receives the question, sources and checked context. Do not send personal data, secrets or private code.
+- The beta is free, but there are global limits and provider limits. The absence of a per-account daily cap does not mean unlimited use.
+- Conversation examples are fictional. Editorial images should not be confused with records of the experiment or the news.
+- Private code, credentials and personal data are not part of this public showcase.
 
-## O que vem depois
+## What comes next
 
-A plataforma segue como beta em evolução. Melhorias experimentais não são apresentadas como funções já disponíveis.
+The platform continues as an evolving beta. Experimental improvements are not presented as features already available.
 
-- As capturas desta apresentação mostram a versão acessível em 31 de outubro de 2026.
-- Novos recursos só serão anunciados como disponíveis depois de publicados e conferidos.
-- Explore o aplicativo, abra as fontes e acompanhe os próximos passos neste repositório.
+- The screenshots in this presentation show the version accessible on October 31, 2026.
+- New features will only be announced as available after they are published and verified.
+- Explore the app, open the sources and follow the next steps in this repository.
 
 ---
 
-**OmniQuantum · Explore. Questione. Experimente. Confira as fontes.**
+**OmniQuantum · Explore. Question. Experiment. Check the sources.**
